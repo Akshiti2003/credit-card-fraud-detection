@@ -1,0 +1,4 @@
+Model,ROC-AUC,Gini,PR-AUC,KS
+Logistic regression,0.9853,0.9706,0.7599,0.8894
+Random forest,0.9771,0.9542,0.8231,0.8916
+XGBoost,0.9853,0.9706,0.7868,0.8757
