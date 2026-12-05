@@ -40,7 +40,9 @@ os.makedirs("results", exist_ok=True)
 sns.set_theme(style="whitegrid")""")
 
 md("## 1. Load and explore")
-code("""DATA_PATH = "data/creditcard.csv"   # download from Kaggle (see README)
+code("""# Download creditcard.csv from Kaggle (see README) into data/
+DATA_PATH = next((p for p in ["data/creditcard.csv", "../data/archive/creditcard.csv"] if os.path.exists(p)),
+                 "data/creditcard.csv")
 df = pd.read_csv(DATA_PATH)
 print(df.shape)
 print(df["Class"].value_counts())
